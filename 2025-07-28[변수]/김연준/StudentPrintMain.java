@@ -26,7 +26,7 @@ public class StudentPrintMain {
 		total1=kor1+eng1+math1;total2=kor2+eng2+math2;
 		avg1=total1/3;avg2=total2/3;
 		grade1='A';grade2='A';
-		rank1=3;rank2=2;
+		rank1=2;rank2=3;
 		
 		/*
 		 * 3.변수 데이타 출력
