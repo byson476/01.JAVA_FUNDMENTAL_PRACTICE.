@@ -11,7 +11,7 @@ public class StudentPrintMain {
 		int eng1,eng2;
 		int math1,math2;
 		int total1,total2;
-		int avg1,avg2;
+		double avg1,avg2;
 		char grade1,grade2;
 		int rank1,rank2;
 				
