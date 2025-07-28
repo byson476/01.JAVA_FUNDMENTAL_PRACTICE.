@@ -50,7 +50,6 @@ public class StudentPrintMain {
 		/*
 		 * 3.변수 데이타 출력
 		 */
-		
 		System.out.println("------------------학생성적출력-----------------");
 		System.out.println("학번  이름   국어 영어 수학 총점 평균 평점 석차");
 		System.out.println("-----------------------------------------------");   
