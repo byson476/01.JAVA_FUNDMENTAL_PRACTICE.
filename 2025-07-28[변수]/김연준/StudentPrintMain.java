@@ -32,7 +32,7 @@ public class StudentPrintMain {
 		 * 3.변수 데이타 출력
 		 */
 		System.out.println("----------------학생 성적출력---------------------");
-		System.out.println("학번  이름   국어 영어 수학 총점 평균 평점 석차");
+		System.out.println("학번  이름   국어 영어 수학 총점  평균 평점 석차");
 		System.out.println("--------------------------------------------------");
 		System.out.println(" "+number1+"   "+name1+"   "+kor1+"   "+eng1+"   "+math1+"   "+total1+"  "+avg1+"   "+grade1+"    "+rank1);
 		System.out.println(" "+number2+"   "+name2+"   "+kor2+"   "+eng2+"   "+math2+"   "+total2+"  "+avg2+"   "+grade2+"    "+rank2);
