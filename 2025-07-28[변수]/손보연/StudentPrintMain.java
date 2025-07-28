@@ -23,6 +23,7 @@ public class StudentPrintMain {
 		double average2;
 		char   level2;
 		char   grade2;
+		
 		/*
 		 * 2.변수에 데이타(리터럴)대입
 		 */
