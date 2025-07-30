@@ -45,32 +45,32 @@ public class StudentScorePrint {
 		 *   - 100점이 넘는 수나 음수가 입력되면 메세지를 출력하고 return(프로그램종료)한다.
 		 */
 		kor1 = 42;
-		if(kor1>100 && kor1<0) {
+		if(kor1>100 || kor1<0) {
 			System.out.println("오류");
 			return;
 		}
 		eng1 = 56;
-		if(kor1>100 && kor1<0) {
+		if(eng1>100 || eng1<0) {
 			System.out.println("오류");
 			return;
 		}
 		math1 = 78;
-		if(kor1>100 && kor1<0) {
+		if(math1>100 || math1<0) {
 			System.out.println("오류");
 			return;
 		}
 		kor2 = 45;
-		if(kor1>100 && kor1<0) {
+		if(kor2>100 || kor2<0) {
 			System.out.println("오류");
 			return;
 		}
 		eng2 = 53;
-		if(kor1>100 && kor1<0) {
+		if(eng2>100 || eng2<0) {
 			System.out.println("오류");
 			return;
 		}
 		math2 = 76;
-		if(kor1>100 && kor1<0) {
+		if(math2>100 || math2<0) {
 			System.out.println("오류");
 			return;
 		}
