@@ -39,27 +39,27 @@ public class StudentScorePrint {
 		 *   - 100점이 넘는 수나 음수가 입력되면 메세지를 출력하고 return(프로그램종료)한다.
 		 */
 		if (kor1 < 0 || kor1 > 100) {
-			System.out.println("잘못된 입력"+ kor1);
+			System.out.println("떙 ~ 입력범위 아님"+ kor1);
 			return;
 		}
 		if (kor2 < 0 || kor2 > 100) {
-			System.out.println("잘못된 입력"+ kor2);
+			System.out.println("떙 ~ 입력범위 아님"+ kor2);
 			return;
 		}
 		if (eng1 < 0 || eng1 > 100) {
-			System.out.println("잘못된 입력"+ eng1);
+			System.out.println("떙 ~ 입력범위 아님"+ eng1);
 			return;
 		}
 		if (eng2 < 0 || eng2 > 100) {
-			System.out.println("잘못된 입력"+ eng2);
+			System.out.println("떙 ~ 입력범위 아님"+ eng2);
 			return;
 		}
 		if (math1 < 0 || math1 > 100) {
-			System.out.println("잘못된 입력"+ math1);
+			System.out.println("떙 ~ 입력범위 아님"+ math1);
 			return;
 		}
 		if (math2 < 0 || math2 > 100) {
-			System.out.println("잘못된 입력"+ math2);
+			System.out.println("떙 ~ 입력범위 아님"+ math2);
 			return;
 		}
 
@@ -116,10 +116,6 @@ public class StudentScorePrint {
 		System.out.printf("%3d %5s %4d %4d %4d %3d %5.1f %3c %4d \n",num1,name1,kor1,eng1,math1,total1,avg1,rating1,rank1 );
 		System.out.printf("%3d %5s %4d %4d %4d %3d %5.1f %3c %4d \n",num2,name2,kor2,eng2,math2,total2,avg2,rating2,rank2 );		
 		System.out.println("-----------------------------------------------");
-		
-	
-		
-		
 
 	}
 }
