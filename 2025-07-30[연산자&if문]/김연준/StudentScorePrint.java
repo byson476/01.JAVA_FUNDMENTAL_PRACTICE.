@@ -60,25 +60,25 @@ public class StudentScorePrint {
 		total1=kor1+eng1+math1;total2=kor2+eng2+math2;
 		avg1=total1/3.0;avg2=total2/3.0;
 		grade1='F';
-		if(avg1<=100&&avg1>=90) {
+		if(avg1>=90) {
 			grade1='A';
-		}else if(avg1<90&&avg1>=80) {
+		}else if(avg1>=80) {
 			grade1='B';
-		}else if(avg1<80&&avg1>=70) {
+		}else if(avg1>=70) {
 			grade1='C';
-		}else if(avg1<70&&avg1>=60) {
+		}else if(avg1>=60) {
 			grade1='D';
 		}else {
 			grade1='F';
 		}
 		grade2='F';
-		if(avg2<=100&&avg2>=90) {
+		if(avg2>=90) {
 			grade2='A';
-		}else if(avg2<90&&avg2>=80) {
+		}else if(avg2>=80) {
 			grade2='B';
-		}else if(avg2<80&&avg2>=70) {
+		}else if(avg2>=70) {
 			grade2='C';
-		}else if(avg2<70&&avg2>=60) {
+		}else if(avg2>=60) {
 			grade2='D';
 		}else {
 			grade2='F';
