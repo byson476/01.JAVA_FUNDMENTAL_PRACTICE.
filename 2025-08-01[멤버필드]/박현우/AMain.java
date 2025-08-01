@@ -9,9 +9,9 @@ public class AMain {
 		System.out.println("값 출력(i)"+a.i);
 		System.out.println("값 출력(j)"+a.i);
 		
-		a.i();
+		a.i(8);
 		
-		a.j();
+		a.j(11);
 		
 	}
 }

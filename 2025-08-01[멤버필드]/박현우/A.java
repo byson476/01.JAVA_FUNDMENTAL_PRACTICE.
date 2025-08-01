@@ -4,21 +4,24 @@ public class A {
 	int j;
 	
 	
-	void i() {
+	void i(int i) {
 		for (int t =1; t<i; t++) {
 			for(int y =2; y <i; y++) {
-				System.out.printf("%d x %d = %3d  ",y,t,y*t);
+				if(t==7 && y ==7) {
+					System.out.printf("%d x %d = %3d  ",y,t,y*t);
+				}
 			}
-			System.out.println();
 		}
 		System.out.println();
 	}
-	void j() {
+	void j(int j) {
 		for (int t =1; t<j-1; t++) {
 			for(int y =2; y <j-1; y++) {
-				System.out.printf("%d x %d = %3d  ",y,t,y*t);
+				if(t==9 && y ==9) {
+					System.out.printf("%d x %d = %3d  ",y,t,y*t);
+				}
 			}
-			System.out.println();
+
 		}
 	}
 	
