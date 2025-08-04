@@ -76,12 +76,12 @@ public class Student {
 	 */
 	public void headerPrint() {
 		System.out.printf("--------------학생 성적출력-------------------%n");
-		System.out.printf("%s %3s %3s %s %s %s %s %s %s%n", "학번", "이름", "국어", "영어", "수학", "총점", "평균", "평점", "석차");
+		System.out.printf("%s %3s %3s %s %s %s %s %s %s\n", "학번", "이름", "국어", "영어", "수학", "총점", "평균", "평점", "석차");
 		System.out.printf("-----------------------------------------------%n");
 		}
 	
 		public void print() {
-	    System.out.printf("%3d %4s %4d %4d %4d %4d %4.1f %3c %4d%n", this.no, this.name, this.kor, this.eng, this.math,
+	    System.out.printf("%3d %4s %4d %4d %4d %4d %4.1f %3c %4d\n", this.no, this.name, this.kor, this.eng, this.math,
 			this.tot, this.avg, this.grade, this.rank);
 		}
 }
