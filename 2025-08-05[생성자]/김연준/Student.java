@@ -108,16 +108,8 @@ public class Student {
 		return tot;
 	}
 
-	public void setTot(int tot) {
-		this.tot = tot;
-	}
-
 	public char getGrade() {
 		return grade;
-	}
-
-	public void setGrade(char grade) {
-		this.grade = grade;
 	}
 
 }
