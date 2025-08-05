@@ -99,6 +99,11 @@ public class Student {
 	/*
 	 * 출력메쏘드
 	 */
+
+	public void printStudentInfo() {
+		System.out.printf("%2d  %-4s %4d %4d %4d %4d %5.1f  %c\n", no, name, kor, eng, math, tot, avg, grade);
+	}
 	
 	
+
 }
