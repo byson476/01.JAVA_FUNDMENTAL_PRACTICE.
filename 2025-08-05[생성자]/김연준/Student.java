@@ -70,11 +70,11 @@ public class Student {
 	public void calculateGrade() {
 		if (this.avg >= 90)
 			this.grade = 'A';
-		else if (this.avg < 90 && this.avg >= 80)
+		else if (this.avg >= 80)
 			this.grade = 'B';
-		else if (this.avg < 80 && this.avg >= 70)
+		else if (this.avg >= 70)
 			this.grade = 'C';
-		else if (this.avg < 70 && this.avg >= 60)
+		else if (this.avg >= 60)
 			this.grade = 'D';
 		else
 			this.grade = 'F';
