@@ -59,10 +59,11 @@ public class StudentMemberMethodMain {
 		System.out.println("--------------학생 성적출력-------------------");
 		System.out.println("학번  이름   국어 영어 수학 총점 평균 평점 석차");
 		System.out.println("-----------------------------------------------");
-		System.out.printf("%d %6s %4d %4d %4d %4d %5.1f %3s\n", stu1.no, stu1.name, stu1.kor, stu1.eng, stu1.math, stu1.tot, stu1.avg, stu1.grade);
-		System.out.printf("%d %6s %4d %4d %4d %4d %5.1f %3s\n", stu2.no, stu2.name, stu2.kor, stu2.eng, stu2.math, stu2.tot, stu2.avg, stu2.grade);
-		System.out.printf("%d %6s %4d %4d %4d %4d %5.1f %3s\n", stu3.no, stu3.name, stu3.kor, stu3.eng, stu3.math, stu3.tot, stu3.avg, stu3.grade);
 		
+		stu1.printStudentInfo();
+		stu2.printStudentInfo();
+		stu3.printStudentInfo();
 	}
+
 
 }
