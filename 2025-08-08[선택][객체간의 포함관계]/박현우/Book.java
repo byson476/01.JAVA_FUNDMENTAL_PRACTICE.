@@ -55,6 +55,7 @@ public class Book {
 		System.out.println("번호 : "+this.no);
 		System.out.println("타이틀 : "+this.title);
 		System.out.println("장르 : "+this.genre);
+		System.out.println("디테일 : "+this.detail);
 	}
 	public String toString() {
 		return getClass().getName();
