@@ -83,7 +83,7 @@ public class AcademyMemberArrayMain {
 			if (academyMember instanceof AcademyStudent) {
 				AcademyStudent tempStudent=(AcademyStudent)academyMember;
 				String ban=tempStudent.getBan();
-				if (tempStudent.getBan()=="자바") {
+				if (ban=="자바") {
 					academyMember.print();
 				}
 			}
@@ -95,7 +95,7 @@ public class AcademyMemberArrayMain {
 			if (academyMember instanceof AcademyGangsa) {
 				AcademyGangsa tempGansa=(AcademyGangsa)academyMember;
 				String subject=tempGansa.getSubject();
-				if (tempGansa.getSubject()=="자바") {
+				if (subject=="자바") {
 					academyMember.print();
 				}
 			}
@@ -107,7 +107,7 @@ public class AcademyMemberArrayMain {
 			if (academyMember instanceof AcademyStaff) {
 				AcademyStaff tempStaff=(AcademyStaff)academyMember;
 				String depart=tempStaff.getDepart();
-				if (tempStaff.getDepart()=="영업") {
+				if (depart=="영업") {
 					academyMember.print();
 				}
 			}
